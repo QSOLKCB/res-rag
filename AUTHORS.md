@@ -79,7 +79,9 @@ explicitly.
 
 ## Citation guidance
 
-Cite the [v1.1.0 preprint on Figshare](https://doi.org/10.6084/m9.figshare.35459704.v1) using the full author list.
+Cite the [v1.1.0 preprint on Figshare](https://doi.org/10.6084/m9.figshare.35459704.v1) for the framework
+and the [reference verifiers](https://doi.org/10.6084/m9.figshare.35459848.v1) for the software.
+Both records use the nine authors in the order above.
 
 - [`CITATION.cff`](CITATION.cff)
 - [`paper/CONTRIBUTIONS.md`](paper/CONTRIBUTIONS.md)
