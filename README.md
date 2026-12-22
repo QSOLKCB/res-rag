@@ -1,10 +1,10 @@
 # RES=RAG — Relational Equilibrium Framework
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21917464.svg)](https://doi.org/10.5281/zenodo.21917464)
+[![Figshare preprint DOI 10.6084/m9.figshare.35459704.v1](paper/preprint-doi.svg)](https://doi.org/10.6084/m9.figshare.35459704.v1)
 
 **Origin Theory:** Jean-Charles Tassan  
 **Formal Specification & Systems Architecture:** Trent Slade (QSOL-IMC)  
 **Current release:** `1.1.0`  
-**Reserved Zenodo version DOI:** `10.5281/zenodo.21917464`
+**Preprint DOI:** [10.6084/m9.figshare.35459704.v1](https://doi.org/10.6084/m9.figshare.35459704.v1)
 
 **RES=RAG** (Relational Equilibrium between Substrate and Generation) models human-machine interaction as a dynamic relation between receptive/context-grounded dynamics (RES) and generative/novelty-producing dynamics (RAG). This repository is the canonical specification layer for the formal theory, falsifiability programme, and Coherent State Network Protocol (CSNP).
 
@@ -77,9 +77,6 @@ Reported values can be preserved with provenance without being allowed to alter 
 - [Verifier tests 1.1.0](protocol/tests/verify_receipt_v1_1.test.mjs)
 - [Authors and citation team](AUTHORS.md)
 - [Contribution and provenance record](paper/CONTRIBUTIONS.md)
-- [Zenodo metadata](.zenodo.json)
-
-The archival Zenodo bundle for v1.1.0 additionally contains the compiled PDF, generated LaTeX edition, SHA-256 manifest, and deposit guidance.
 
 ### v1.0.0 — archival predecessor
 
@@ -91,9 +88,15 @@ The archival Zenodo bundle for v1.1.0 additionally contains the compiled PDF, ge
 
 ## Citation and license
 
-Use [`CITATION.cff`](CITATION.cff) for machine-readable citation metadata. The complete nine-person citation team is preserved in v1.1.0.
+For the framework, cite [RES=RAG and the Coherent State Network Protocol: A Formal Architecture for Endogenous Stability in Human-Machine Systems](https://doi.org/10.6084/m9.figshare.35459704.v1) (Figshare, 2026). [`CITATION.cff`](CITATION.cff) lists all nine authors in citation order.
+
+For reproducible software results, also identify the [v1.1.0 source](https://github.com/QSOLKCB/res-rag/tree/053bf73d7493ec745f31806a99e522e9818c0f27/protocol) and the verifier used. The DOI above identifies the paper only.
 
 This repository is licensed under the [Creative Commons Attribution 4.0 International license](https://creativecommons.org/licenses/by/4.0/) (`CC-BY-4.0`).
+
+### Archive history
+
+Zenodo removed the earlier combined deposit on 1 December 2026. Its [removal notice](https://doi.org/10.5281/zenodo.21917464) and [deposit metadata](.zenodo.json) document the original release.
 
 ---
 

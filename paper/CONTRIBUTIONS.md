@@ -137,9 +137,10 @@ canonical expansion of CSNP. The earlier **Client-Side Narrative Protocol**
 term, associated with Mohamad Al-Zawahreh and the ARK/CSNP research lineage, is
 preserved as an optional sovereign-memory implementation profile.
 
-## Archival checklist
+## Original v1.1.0 archival checklist
 
-Before DOI deposit:
+This checklist documents the earlier Zenodo deposit. The current paper citation
+is the [Figshare preprint](https://doi.org/10.6084/m9.figshare.35459704.v1).
 
 - preserve all nine citation names in the paper and DOI metadata;
 - add any confirmed ORCID identifiers and affiliations without dropping
