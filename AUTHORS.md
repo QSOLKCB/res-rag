@@ -79,12 +79,11 @@ explicitly.
 
 ## Citation guidance
 
-The machine-readable and archival citation records are:
+Cite the [v1.1.0 preprint on Figshare](https://doi.org/10.6084/m9.figshare.35459704.v1) using the full author list.
 
 - [`CITATION.cff`](CITATION.cff)
 - [`paper/CONTRIBUTIONS.md`](paper/CONTRIBUTIONS.md)
-- [`.zenodo.json`](.zenodo.json)
-- the final Zenodo record after the tagged v1.1.0 snapshot is archived
+- [Earlier deposit history](README.md#archive-history)
 
 Users should cite the complete team for the consolidated v1.1.0 formalization
 and separately cite antecedent works on which a particular implementation

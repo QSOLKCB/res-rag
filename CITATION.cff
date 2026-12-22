@@ -3,7 +3,7 @@ message: "If you use this framework, please cite it as below."
 title: "RES=RAG: Relational Equilibrium between Substrate and Generation"
 type: software
 version: 1.1.0
-date-released: 2026-08-13
+date-released: "2026-08-13"
 
 authors:
   - family-names: Tassan
@@ -82,6 +82,7 @@ preferred-citation:
       given-names: Timothy
   title: "RES=RAG and the Coherent State Network Protocol: A Formal Architecture for Endogenous Stability in Human-Machine Systems"
   year: 2026
-  journal: "Version 1.1.0 preprint"
-  doi: 10.5281/zenodo.21917464
-  url: https://doi.org/10.5281/zenodo.21917464
+  journal: "Figshare (preprint)"
+  version: "1.1.0"
+  doi: 10.6084/m9.figshare.35459704.v1
+  url: https://doi.org/10.6084/m9.figshare.35459704.v1

@@ -1,10 +1,21 @@
 # Formalization build and review
 
+## v1.1.0 preprint
+
+[RES=RAG and the Coherent State Network Protocol: A Formal Architecture for Endogenous Stability in Human-Machine Systems](https://doi.org/10.6084/m9.figshare.35459704.v1)
+
+The [Markdown manuscript](RES_RAG_CSNP_Formalization_v1.1.0.md) and
+[bibliography](references.bib) belong to release `v1.1.0`. Figshare's `.v1`
+identifies the first published version of the preprint on that platform.
+See [the citation record](../CITATION.cff) for author order and the paper DOI.
+
+## v1.0.0 archive
+
 The archival source is
 `RES_RAG_CSNP_Formalization_v1.0.0.tex`. The GitHub-readable edition is
 `RES_RAG_CSNP_Formalization_v1.0.0.md`.
 
-## Build
+### Build
 
 From this directory:
 
@@ -21,9 +32,11 @@ and the packages declared in the preamble.
 From the repository root:
 
 ```sh
-node --test protocol/tests/verify_receipt.test.mjs
+node --test protocol/tests/verify_receipt.test.mjs protocol/tests/verify_receipt_v1_1.test.mjs
 node protocol/tools/verify_receipt.mjs \
   protocol/examples/csnp-receipt.example.json
+node protocol/tools/verify_receipt_v1_1.mjs \
+  protocol/examples/csnp-receipt-v1.1.0.example.json
 ```
 
 ## Archival review
