@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="22" viewBox="0 0 330 22" role="img" aria-labelledby="badge-title">
+  <title id="badge-title">Figshare software DOI 10.6084/m9.figshare.35459848.v1</title>
+  <rect width="330" height="22" rx="4" fill="#225387"/>
+  <path d="M4 0H93V22H4Q0 22 0 18V4Q0 0 4 0Z" fill="#203646"/>
+  <g fill="white" font-family="DejaVu Sans, sans-serif" font-size="12" text-anchor="middle">
+    <text x="46.5" y="15.3">Software DOI</text>
+    <text x="211.5" y="15.3">10.6084/m9.figshare.35459848.v1</text>
+  </g>
+</svg>

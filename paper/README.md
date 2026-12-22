@@ -29,6 +29,9 @@ and the packages declared in the preamble.
 
 ## Protocol checks
 
+The [companion software on Figshare](https://doi.org/10.6084/m9.figshare.35459848.v1)
+includes the two verifiers, tests, schemas and example receipts.
+
 From the repository root:
 
 ```sh

@@ -1,7 +1,10 @@
 cff-version: 1.2.0
-message: "If you use this framework, please cite it as below."
-title: "RES=RAG: Relational Equilibrium between Substrate and Generation"
+message: "Cite the software record for the verifiers and the preferred preprint for the framework. Cite both when you use both."
+title: "RES=RAG / CSNP-RP 1.1.0 — Reference Receipt Verifiers and Test Suite"
 type: software
+doi: 10.6084/m9.figshare.35459848.v1
+url: https://doi.org/10.6084/m9.figshare.35459848.v1
+commit: 053bf73d7493ec745f31806a99e522e9818c0f27
 version: 1.1.0
 date-released: "2026-08-13"
 
@@ -32,14 +35,12 @@ authors:
 repository-code: https://github.com/QSOLKCB/res-rag
 
 abstract: >
-  RES=RAG is a formal theoretical framework for receptive-generative
-  equilibrium in human-machine systems. Version 1.1.0 extends the bounded,
-  non-zero Wasserstein formalization and deterministic CSNP reference profile
-  with signed RES/RAG temporal displacement, four-stage semantic-cycle labels,
-  a falsifiable multi-task braking intervention, and provenance-labelled
-  research claims while preserving local metric-profile calibration and the
-  v1.0 reference governability predicate. Receipt verification enforces that
-  predicate one way rather than deriving the complete classification label set.
+  This package provides offline JavaScript verifiers for receipts from the
+  Coherent State Network Protocol Reference Profile (CSNP-RP) versions
+  1.0.0 and 1.1.0. It includes tests, example receipts, schemas and
+  specifications. The verifiers check state and receipt hashes and enforce
+  the conditions required for a governable label. They do not derive all
+  classification labels from measurements.
 
 keywords:
   - consciousness
@@ -50,6 +51,9 @@ keywords:
   - human-machine interaction
   - AI safety
   - CSNP
+  - CSNP-RP
+  - receipt verification
+  - JavaScript
   - reproducibility
   - transport geometry
   - temporal alignment
